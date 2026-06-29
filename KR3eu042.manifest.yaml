@@ -1,0 +1,276 @@
+canonical_identifier: bkk:krp/KR3eu042/v1
+canonical_location: https://kanripo.org/bkk/KR3eu042/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫事啟源
+  identifiers:
+    krp: KR3eu042
+  tags:
+    kr-categories: KR3eu
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu042.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eu042_000.yaml, hash: 'sha256:749073d07fcf1121a82300733d468a25ecdae4d00570a98074461f9788f64a0e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eu042_000.markers.yaml, hash: 'sha256:5ce708c4af1e55ef38f0b636abd89785140d9a40421e4a198c493395bc11263b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d3.h1s1
+    span:
+    - front
+    - 0
+    - 324
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 615
+  label: 緒言
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4.h1s1
+    span:
+    - body
+    - 615
+    - 12146
+  label: 正文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d4
+    span:
+    - body
+    - 831
+    - 2973
+  label: 解剖
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d5
+    span:
+    - body
+    - 2973
+    - 3704
+  label: 澒劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d6
+    span:
+    - body
+    - 3704
+    - 4055
+  label: 熨法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d7
+    span:
+    - body
+    - 4055
+    - 4282
+  label: 灌水
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d8
+    span:
+    - body
+    - 4282
+    - 4572
+  label: 腳湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d9
+    span:
+    - body
+    - 4572
+    - 5357
+  label: 酒劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d10
+    span:
+    - body
+    - 5357
+    - 5546
+  label: 制鏈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d11
+    span:
+    - body
+    - 5546
+    - 6294
+  label: 蒙汗
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d12
+    span:
+    - body
+    - 6294
+    - 6816
+  label: 起泡
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d13
+    span:
+    - body
+    - 6816
+    - 7100
+  label: 唧筒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d14
+    span:
+    - body
+    - 7100
+    - 7292
+  label: 導尿
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d15
+    span:
+    - body
+    - 7292
+    - 7520
+  label: 塗藥
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d16
+    span:
+    - body
+    - 7520
+    - 7685
+  label: 芥子膏
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d17
+    span:
+    - body
+    - 7685
+    - 7937
+  label: 嚏藥
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d18
+    span:
+    - body
+    - 7937
+    - 8581
+  label: 齅烔
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d19
+    span:
+    - body
+    - 8581
+    - 9277
+  label: 筩針
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d20
+    span:
+    - body
+    - 9277
+    - 9547
+  label: 角法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d21
+    span:
+    - body
+    - 9547
+    - 9956
+  label: 蜞針
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d22
+    span:
+    - body
+    - 9956
+    - 10950
+  label: 刺絡
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d4d23
+    span:
+    - body
+    - 10950
+    - 12146
+  label: 引痘
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d5.h1s1
+    span:
+    - body
+    - 12146
+    - 12305
+  label: 跋一
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu042_jc_000-d6.h1s1
+    span:
+    - body
+    - 12305
+    - 12558
+  label: 跋二
+  type: section
+  level: 1
+hash: sha256:9e8e3ab50336831d33038acf3bb7b692121f2a276a51aa308acfe07719f63c94
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
