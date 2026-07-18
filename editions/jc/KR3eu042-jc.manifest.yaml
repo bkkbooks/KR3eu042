@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eu042_000-jc.yaml, hash: 'sha256:35f57844641d4dda7237303dd28f8083836b415fa0dd9960b9a2ac8488cdbcf8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eu042_000-jc.markers.yaml, hash: 'sha256:1577eb862e6e902dd03454f77869c8db62b7739b8674534310ef39db0c8690c8'}
+  - {seq: 0, role: markers, filename: assets/KR3eu042_000-jc.markers.yaml, hash: 'sha256:836ef434007d95525b042ca5a1cdc7271853de0dbc60e4ac35c65c93ea96afde'}
 table_of_contents:
 - ref:
     seq: 0
@@ -270,4 +270,4 @@ table_of_contents:
   label: 跋二
   type: section
   level: 1
-hash: sha256:709ddcffeb945d541281fec9792f39717a6c3a5a3edecf6bac30e98ea350eade
+hash: sha256:d685d283bcda311f4f250dca9e9ae52221f18e29cfccf69538ebb7a13705ba3a
